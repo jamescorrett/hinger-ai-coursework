@@ -1,0 +1,44 @@
+# hinger-ai-coursework
+Group AI coursework: Hinger game, Minimax and ASL recognition
+
+## Run the integrated game
+
+Use a Python environment with MediaPipe, scikit-learn, matplotlib and Pillow installed.
+
+```bash
+python3 -m pip install mediapipe scikit-learn matplotlib Pillow
+```
+
+On a fresh checkout, generate the cleaned dataset and trained models using the supplied raw landmark CSV:
+
+```bash
+python3 asl_clean_csv_simple.py
+python3 asl_normalise_simple.py
+python3 training_and_optimisation.py
+```
+
+These scripts protect existing output folders/files from being overwritten. If you have already generated the results with the current dataset, do not run them again unless you first move the old outputs elsewhere.
+
+Run the state, gameplay and agent tests:
+
+```bash
+python3 a1_state.py
+python3 a3_game.py
+python3 a2_agent.py
+```
+
+Play using ASL images:
+
+```bash
+python3 a3_advGame.py
+```
+
+Enter the path to an unseen hand-pose image when prompted (without surrounding quotes). Images are prepared using the training image preparation function, then passed through MediaPipe, wrist normalisation, feature engineering and the saved best classifier. The predicted A-Y letter selects a cell; a Z prediction asks for confirmation before forfeiting. Enter y to forfeit, or any other response to select another image. An invalid predicted move is handled by the original game rules. No webcam is required. The classifier and hand detector are loaded once per game.
+
+The integrated opponent uses `Agent` from `a2_agent.py`, with alpha-beta pruning as the default strategy. Minimax remains available via `next_move(state, mode="minimax")`.
+
+The raw landmark CSV and MediaPipe task file are included. Original and prepared photos are not included in this branch; supply your own unseen test images. Only load model pickle files that you trust, preferably generated locally by the training script.
+
+## AI use declaration
+
+ChatGPT assisted with inspecting and merging the existing branches, assisted the new ASL gameplay integration (`a3_advGame.py`), and documenting setup and the remaining opponent integration. ChatGPT also reviewed Jacob's existing agent, corrected its default group name and header, and updated the ASL game to use the new agent without changing its search algorithms.
