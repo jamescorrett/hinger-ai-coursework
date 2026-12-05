@@ -9,8 +9,8 @@ import csv
 # Map each member's original image folder to their student ID for the output filename.
 students = {
     "ASL Ammar": "100523557",
-    "ASL Jacob/ASL": "100538247",
-    "ASL James/asl_images_padded": "100534304",
+    "ASL Jacob": "100538247",
+    "ASL James": "100534304",
     "ASL Maher": "100539397"
 }
 
