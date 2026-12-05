@@ -48,7 +48,7 @@ The raw landmark CSV and MediaPipe task file are included. Original and prepared
 - James: ASL photograph collection, ASL preparation, landmark extraction, cleaning, normalisation, feature engineering, classifiers and integration (`asl_prepare.py`, `asl_extract.py`, `asl_clean_csv.py`, `asl_normalise.py`, `feature_engineering.py`, `knn.py`, `training_and_optimisation.py`, `a3_advGame.py`).
 - Maher: ASL photograph collection.
 
-These describe primary responsibilities, not exclusive authorship. `a4_minimax.py` is an earlier standalone implementation, not used by the integrated game.
+ `a4_minimax.py` is an earlier standalone implementation, not used by the integrated game.
 
 ## AI use declaration
 
