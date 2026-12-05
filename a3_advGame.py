@@ -14,9 +14,9 @@ except ImportError:
 from a1_state import State
 from a3_game import play
 from a2_agent import Agent
-from asl_extract_simple import extract_features
-from asl_prepare_simple import save_image
-from asl_normalise_simple import normalise_hand
+from asl_extract import extract_features
+from asl_prepare import save_image
+from asl_normalise import normalise_hand
 from feature_engineering import FEATURE_NAMES, make_features
 
 

@@ -12,8 +12,8 @@ python3 -m pip install mediapipe scikit-learn matplotlib Pillow
 On a fresh checkout, generate the cleaned dataset and trained models using the supplied raw landmark CSV:
 
 ```bash
-python3 asl_clean_csv_simple.py
-python3 asl_normalise_simple.py
+python3 asl_clean_csv.py
+python3 asl_normalise.py
 python3 training_and_optimisation.py
 ```
 
@@ -42,3 +42,5 @@ The raw landmark CSV and MediaPipe task file are included. Original and prepared
 ## AI use declaration
 
 ChatGPT assisted with inspecting and merging the existing branches, assisted the new ASL gameplay integration (`a3_advGame.py`), and documenting setup and the remaining opponent integration. ChatGPT also reviewed Jacob's existing agent, corrected its default group name and header, and updated the ASL game to use the new agent without changing its search algorithms.
+
+ChatGPT added the Z-forfeit confirmation and optional readline import in `a3_advGame.py`, and assisted with renaming the four preprocessing scripts and updating their import and documentation references.
