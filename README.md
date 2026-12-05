@@ -9,6 +9,8 @@ Use a Python environment with MediaPipe, scikit-learn, matplotlib and Pillow ins
 python3 -m pip install mediapipe scikit-learn matplotlib Pillow
 ```
 
+The prepared photographs belong in `ASL_photos/`, organised into A–Z folders. `asl_prepare.py` creates this folder from the original photographs and `asl_extract.py` reads it to produce `asl_landmarks_raw.csv`. These steps are only needed if preparing the photos or regenerating the raw landmark CSV.
+
 On a fresh checkout, generate the cleaned dataset and trained models using the supplied raw landmark CSV:
 
 ```bash
@@ -44,3 +46,5 @@ The raw landmark CSV and MediaPipe task file are included. Original and prepared
 ChatGPT assisted with inspecting and merging the existing branches, assisted the new ASL gameplay integration (`a3_advGame.py`), and documenting setup and the remaining opponent integration. ChatGPT also reviewed Jacob's existing agent, corrected its default group name and header, and updated the ASL game to use the new agent without changing its search algorithms.
 
 ChatGPT added the Z-forfeit confirmation and optional readline import in `a3_advGame.py`, and assisted with renaming the four preprocessing scripts and updating their import and documentation references.
+
+ChatGPT updated the prepared-photo folder references to `ASL_photos` and the corresponding README instructions.

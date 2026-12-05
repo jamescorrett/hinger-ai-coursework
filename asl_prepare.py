@@ -43,11 +43,11 @@ def save_image(source, destination):
 
 if __name__ == "__main__":
     root = Path(__file__).resolve().parent
-    output = root / "ASL_simple_output"
+    output = root / "ASL_photos"
 
     # I keep the original photos and any previous prepared dataset unchanged.
     if output.exists():
-        raise SystemExit("ASL_simple_output already exists. Rename the folder and try again.")
+        raise SystemExit("ASL_photos already exists. Rename the folder and try again.")
     output.mkdir()
 
     # Keep a log so we can trace each prepared photo back to the original and spot failures.

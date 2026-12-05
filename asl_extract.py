@@ -34,13 +34,13 @@ def extract_features(photo, detector):
 if __name__ == "__main__":
     # Find the prepared JPG images inside the A-Z folders, using paths relative to this file
     root = Path(__file__).resolve().parent
-    photos = sorted((root / "ASL_simple_output").glob("*/*.jpg"))
+    photos = sorted((root / "ASL_photos").glob("*/*.jpg"))
     model = root / "hand_landmarker.task"
     output = root / "asl_landmarks_raw.csv"
 
     # Check the inputs exist before starting and protect any previous extraction results
     if not photos:
-        raise SystemExit("No photos found. Check the ASL_simple_output folder.")
+        raise SystemExit("No photos found. Check the ASL_photos folder.")
     if not model.is_file():
         raise SystemExit("Missing hand_landmarker.task. Put it in the same folder as this script.")
     if output.exists():
