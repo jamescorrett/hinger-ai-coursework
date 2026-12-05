@@ -44,10 +44,11 @@ The raw landmark CSV and MediaPipe task file are included. Original and prepared
 ## AI use declaration
 
 ChatGPT -
-assisted James with debugging ('training_and_optimisation.py')
-assisted James with debugging the 'asl_clean.py' & 'asl_normalise.py' files.
-assisted James with developing the readMe.
-assisted James with merging existing branches.
-assisted developing the ASL gameplay integration (`a3_advGame.py`), documenting setup and the remaining opponent integration tweaks.
-assisted with reviewing Jacob's existing agent, corrected syntax, and updated the ASL game to use the new agent without changing its search algorithms.
+
+- assisted James with debugging ('training_and_optimisation.py')
+- assisted James with debugging the 'asl_clean.py' & 'asl_normalise.py' files.
+- assisted James with developing the readMe.
+- assisted James with merging existing branches.
+- assisted developing the ASL gameplay integration (`a3_advGame.py`), documenting setup and the remaining opponent integration tweaks.
+- assisted with reviewing Jacob's existing agent, corrected syntax, and updated the ASL game to use the new agent without changing its search algorithms.
 
