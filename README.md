@@ -52,7 +52,7 @@ ChatGPT -
 - assisted developing the ASL gameplay integration (`a3_advGame.py`), documenting setup and the remaining opponent integration tweaks.
 - assisted with reviewing Jacob's existing agent, corrected syntax, and updated the ASL game to use the new agent without changing its search algorithms.
 
-AI (tool not specified) -
+Claude -
 
 - assisted Ammar with understanding the Hinger rules and implementing the requirement for exactly one counter and a strict increase in the number of regions (`a1_state.py`).
 - assisted Ammar with debugging incorrect scores and understanding why the cost and bonus must be calculated before calling `state.move()` (`a3_game.py`).
