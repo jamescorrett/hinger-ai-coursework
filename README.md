@@ -41,16 +41,27 @@ The integrated opponent uses `Agent` from `a2_agent.py`, with alpha-beta pruning
 
 The raw landmark CSV and MediaPipe task file are included. Original and prepared photos are not included in this branch; supply your own unseen test images. Only load model pickle files that you trust, preferably generated locally by the training script.
 
+## Contributions
+
+- Ammar: Hinger state and game management (`a1_state.py`, `a3_game.py`).
+- Jacob: game-playing agent (`a2_agent.py`).
+- James: ASL preparation, landmark extraction, cleaning, normalisation, feature engineering, classifiers and integration (`asl_prepare.py`, `asl_extract.py`, `asl_clean_csv.py`, `asl_normalise.py`, `feature_engineering.py`, `knn.py`, `training_and_optimisation.py`, `a3_advGame.py`).
+- Maher: ASL photograph collection, alongside the other group members.
+
+These describe primary responsibilities, not exclusive authorship. `a4_minimax.py` is an earlier standalone implementation, not used by the integrated game; its individual author is not confirmed here.
+
 ## AI use declaration
 
 ChatGPT -
 
 - assisted James with debugging (`training_and_optimisation.py`)
-- assisted James with debugging the (`asl_clean.py` & `asl_normalise.py`) files.
+- assisted James with debugging the (`asl_clean_csv.py` & `asl_normalise.py`) files.
 - assisted James with developing the readMe.
 - assisted James with bugfixing after branch merge returned syntax/Null errors.
 - assisted developing the ASL gameplay integration (`a3_advGame.py`), documenting setup and the remaining opponent integration tweaks.
 - assisted with reviewing Jacob's existing agent, corrected syntax, and updated the ASL game to use the new agent without changing its search algorithms.
+
+- drafted the ASL gameplay integration adapter, added the Z-forfeit confirmation and optional readline support, and assisted with renaming the preprocessing files and folder references and updating the headers and documentation.
 
 Claude -
 

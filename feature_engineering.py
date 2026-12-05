@@ -1,5 +1,6 @@
 # Group A09
-# Student IDs: 100539397, 100523557, 100534304, 100538247
+# Responsible student ID: 100534304
+# Partner student IDs: 100539397, 100523557, 100538247
 # Task 6: add geometric features to the normalised landmarks and summarise the dataset.
 import csv
 import math

@@ -1,5 +1,6 @@
 # Group A09
-# Student IDs: 100539397, 100523557, 100534304, 100538247
+# Responsible student ID: 100534304
+# Partner student IDs: 100539397, 100523557, 100538247
 # Task 5: turn each prepared ASL image into 21 hand landmarks, or 63 coordinates.
 from pathlib import Path
 import csv

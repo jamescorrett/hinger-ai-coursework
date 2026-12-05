@@ -1,5 +1,6 @@
 # Group A09
-# Student IDs: 100539397, 100523557, 100534304, 100538247
+# Responsible student ID: 100534304
+# Partner student IDs: 100539397, 100523557, 100538247
 # Task 7: k nearest neighbours implemented from scratch without an ML library
 class KNN:
     # k is the number of neighbours that get a vote; metric controls how distance is calculated

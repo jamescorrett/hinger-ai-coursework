@@ -1,5 +1,6 @@
 # Group A09
-# Student IDs: 100539397, 100523557, 100534304, 100538247
+# Responsible student ID: 100534304
+# Partner student IDs: 100539397, 100523557, 100538247
 # Task 7: compare kNN, decision tree and random forest, tune them and save the trained models.
 from pathlib import Path
 import csv

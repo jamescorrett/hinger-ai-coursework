@@ -1,5 +1,6 @@
 # Group A09
-# Student IDs: 100534304, 100539397, 100523557, 100538247
+# Responsible student ID: 100534304
+# Partner student IDs: 100539397, 100523557, 100538247
 # Task 8: use the trained ASL classifier to play Hinger.
 from pathlib import Path
 import pickle

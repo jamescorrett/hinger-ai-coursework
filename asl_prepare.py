@@ -1,5 +1,6 @@
 # Group A09
-# Student IDs: 100539397, 100523557, 100534304, 100538247
+# Responsible student ID: 100534304
+# Partner student IDs: 100539397, 100523557, 100538247
 # Task 4: prepare the group photos in the required size and naming format.
 from pathlib import Path
 from PIL import Image, ImageOps
