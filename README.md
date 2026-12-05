@@ -48,7 +48,7 @@ ChatGPT -
 - assisted James with debugging (`training_and_optimisation.py`)
 - assisted James with debugging the (`asl_clean.py` & `asl_normalise.py`) files.
 - assisted James with developing the readMe.
-- assisted James with bugfixing filenames after James merged existing branches.
+- assisted James with bugfixing filenames after merged existing branches caused syntax errors.
 - assisted developing the ASL gameplay integration (`a3_advGame.py`), documenting setup and the remaining opponent integration tweaks.
 - assisted with reviewing Jacob's existing agent, corrected syntax, and updated the ASL game to use the new agent without changing its search algorithms.
 
