@@ -1,5 +1,4 @@
-# Group A09
-# Student IDs: 100534304, 100539397, 100523557, 100538247
+# Header: A09, My Student ID: 100538247, others student ids 100523557, 100534304, 100539397
 
 from a1_state import State
 from a3_game import play, Hinger_Bonus

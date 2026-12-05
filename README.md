@@ -44,11 +44,11 @@ The raw landmark CSV and MediaPipe task file are included. Original and prepared
 ## Contributions
 
 - Ammar: Hinger state and game management (`a1_state.py`, `a3_game.py`).
-- Jacob: game-playing agent (`a2_agent.py`).
+- Jacob: game-playing agent (`a2_agent.py`, `a4_minimax.py`).
 - James: ASL preparation, landmark extraction, cleaning, normalisation, feature engineering, classifiers and integration (`asl_prepare.py`, `asl_extract.py`, `asl_clean_csv.py`, `asl_normalise.py`, `feature_engineering.py`, `knn.py`, `training_and_optimisation.py`, `a3_advGame.py`).
 - Maher: ASL photograph collection, alongside the other group members.
 
-These describe primary responsibilities, not exclusive authorship. `a4_minimax.py` is an earlier standalone implementation, not used by the integrated game; its individual author is not confirmed here.
+These describe primary responsibilities, not exclusive authorship. `a4_minimax.py` is an earlier standalone implementation, not used by the integrated game.
 
 ## AI use declaration
 
