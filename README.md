@@ -54,8 +54,8 @@ The raw landmark CSV and MediaPipe task file are included. Original and prepared
 
 ChatGPT -
 
-- assisted James with debugging (`training_and_optimisation.py`)
-- assisted James with debugging the (`asl_clean_csv.py` & `asl_normalise.py`) files.
+- assisted James with debugging the (`training_and_optimisation.py`) Random Forest & Decision Tree implementation.
+- assisted James with debugging (`asl_clean_csv.py` & `asl_normalise.py`).
 - assisted James with developing the README.
 - assisted James with bugfixing after branch merge returned syntax/Null errors.
 - assisted developing the ASL gameplay integration (`a3_advGame.py`).
