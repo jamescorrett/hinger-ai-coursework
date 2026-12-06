@@ -38,7 +38,7 @@ def play(state, agentA, agentB, verbose = True):
         
         if move == "Z":
             if verbose:
-                print(f"{names[me]} gave up!")
+                print(f"{names[me]} gave up!, {names[opp]} wins!")
             return names[opp], scores[opp]
         
         if not state.is_legal(move):
@@ -85,29 +85,35 @@ def tester():
         return State(g)
     
     # win: A is next to B, so A pays cost 1(99), B pays 0(100) so B wins
+    print("--- Test: Win ---")
     res = play(board((0, 0), (0 , 1)), ScriptedAgent("P1", "A"), ScriptedAgent("P2", "B"))
     assert res == ("P2", 100), res
     
     # draw: two isolated counters, both pay 0
+    print("--- Test: Draw ---")
     res = play(board((0, 0), (4, 4)), ScriptedAgent("P1", "A"), ScriptedAgent("P2", "Y"))
     assert res is None
     
     # Z loses immediately
+    print("--- Test: Z loses immediately ---")
     res = play(board((0, 0), (4, 4)), ScriptedAgent("P1", "Z"), ScriptedAgent("P2", ""))
     assert res == ("P2", 100)
     
     # illegal move (empty cell), then non-existent call
+    print("--- Test: Illegal Moves ---")
     res = play(board((0, 0)), ScriptedAgent("P1", "C"), ScriptedAgent("P2", ""))
     assert res == ("P2", 100)
     res = play(board((0, 0)), ScriptedAgent("P1", "7"), ScriptedAgent("P2", ""))
     assert res == ("P2", 100)
     
     # Hinger Bonus: 3-cell diagonal chain; middle cell is a hinger
+    print("--- Test: Hinger Bonus ---")
     chain = board((0, 0), (1, 1), (2, 2))
     res = play(chain, ScriptedAgent("P1", "GM"), ScriptedAgent("P2", "A"))
     assert res is not None and res[0] == "P1" and res[1] == 100 + 100 - 2
     
     # callers state is untouched
+    print("--- Test: State untouched ---")
     s = board((0, 0))
     play(s, ScriptedAgent("P1", "A"), ScriptedAgent("P2", ""))
     assert s.legal_moves() == ['A']
