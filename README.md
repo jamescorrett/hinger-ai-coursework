@@ -54,7 +54,7 @@ The raw landmark CSV and MediaPipe task file are included.
 
 ChatGPT -
 
-- assisted James with debugging the (`training_and_optimisation.py`) Random Forest & Decision Tree implementation.
+- assisted James with debugging the (`training_and_optimisation.py`) also assisted the Random Forest & Decision Tree implementation.
 - assisted James with debugging (`asl_clean_csv.py` & `asl_normalise.py`).
 - assisted James with bugfixing after branch merge returned syntax/Null errors.
 - assisted developing the ASL gameplay integration (`a3_advGame.py`).
