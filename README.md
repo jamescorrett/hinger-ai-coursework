@@ -35,11 +35,11 @@ Play using ASL images:
 python3 a3_advGame.py
 ```
 
-Enter the path to an unseen hand-pose image when prompted (without surrounding quotes). Images are prepared using the training image preparation function, then passed through MediaPipe, wrist normalisation, feature engineering and the saved best classifier. The predicted A-Y letter selects a cell; a Z prediction asks for confirmation before forfeiting. Enter y to forfeit, or any other response to select another image. An invalid predicted move is handled by the original game rules. No webcam is required. The classifier and hand detector are loaded once per game.
+Enter the path to an unseen hand pose image when prompted (without surrounding quotes). Images are prepared using the training image preparation function, then passed through MediaPipe, wrist normalisation, feature engineering and the saved best classifier. The predicted A-Y letter selects a cell; a Z prediction asks for confirmation before forfeiting. Enter y to forfeit, or any other response to select another image. An invalid predicted move is handled by the original game rules. No webcam is required. The classifier and hand detector are loaded once per game.
 
 The integrated opponent uses `Agent` from `a2_agent.py`, with alpha-beta pruning as the default strategy. Minimax remains available via `next_move(state, mode="minimax")`.
 
-The raw landmark CSV and MediaPipe task file are included. Original and prepared photos are not included in this branch; supply your own unseen test images. Only load model pickle files that you trust, preferably generated locally by the training script.
+The raw landmark CSV and MediaPipe task file are included.
 
 ## Contributions
 
@@ -56,7 +56,6 @@ ChatGPT -
 
 - assisted James with debugging the (`training_and_optimisation.py`) Random Forest & Decision Tree implementation.
 - assisted James with debugging (`asl_clean_csv.py` & `asl_normalise.py`).
-- assisted James with developing the README.
 - assisted James with bugfixing after branch merge returned syntax/Null errors.
 - assisted developing the ASL gameplay integration (`a3_advGame.py`).
 - assisted with reviewing Jacob's existing agent, corrected syntax, and updated the ASL game to use the new agent without changing its search algorithms.
